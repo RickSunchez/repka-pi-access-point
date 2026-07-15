@@ -1,0 +1,5 @@
+.DS_Store
+result.txt
+as_string.sh
+deploy.sh
+.env
