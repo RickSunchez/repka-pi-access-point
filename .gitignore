@@ -3,3 +3,4 @@ result.txt
 as_string.sh
 deploy.sh
 .env
+dev.sh
