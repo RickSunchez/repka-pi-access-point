@@ -15,3 +15,15 @@
 ```bash
 GOOS=linux GOARCH=arm64 go build -o bin ./cmd/
 ```
+
+## HOWTO
+
+Работает в связке со скриптом, отслеживающим изменения сетевых интерфейсов
+
+```bash
+ip monitor address | while read -r line; do
+    if echo "$line" | grep -qE "inet.*(eth|wlan)"; then
+        /path/to/compiled/golang/bin
+    fi
+done
+```
